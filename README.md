@@ -47,8 +47,5 @@ This project demonstrates how to use **CSS Grid Layout** to design structured an
 ---
 
 ## 🖥️ How to Run
-
- Clone the repository:
-   ```bash
-   git clone https://github.com/ParthL001/Mondrian-Project.git
+[Modrian Image](https://parthl001.github.io/Mondrian-Image/)
 
